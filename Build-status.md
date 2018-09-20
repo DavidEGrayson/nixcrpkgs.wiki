@@ -1,4 +1,3 @@
-Welcome to the nixcrpkgs wiki!
 This page keeps track of which versions of nixcrpkgs work with which versions of nixpkgs and nix.
 
 To get the version of nixcrpkgs, run `git log -1` in nixcrpkgs.  To get the version of nixpkgs, run `cat ~/.nix-defexpr/channels/nixpkgs/svn-revision`.  To get the version of nix, run `nix --version`.
