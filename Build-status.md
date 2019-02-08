@@ -13,3 +13,8 @@ To see if these versions work together, go into nixcrpkgs and run `./support/man
 * nixcrpkgs: bf9ead44d07fe5a49e054b7ea7269d6c0038aa74
 * nixpkgs: 7d864c6bd63
 * nix: 2.1.3
+
+**On 2019-02-08, @DavidEGrayson says:** I successfully built the dev/david/2019 branch using:
+* nixcrpkgs: 0023391a059ba7c11493367d8147ac233fbddc55
+* nixpkgs: 7d864c6bd63
+* nix: 2.1.3
