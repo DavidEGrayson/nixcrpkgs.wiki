@@ -18,3 +18,8 @@ To see if these versions work together, go into nixcrpkgs and run `./support/man
 * nixcrpkgs: 0023391a059ba7c11493367d8147ac233fbddc55
 * nixpkgs: 7d864c6bd63
 * nix: 2.1.3
+
+**On 2019-02-09, @DavidEGrayson says:** I successfully built the master branch right after the 2019 update using:
+* nixcrpkgs: 7a6f2c034dbd56229c71c6d5b9708c427753623d
+* nixpkgs: 7d864c6bd63
+* nix: 2.1.3
