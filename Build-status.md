@@ -28,4 +28,4 @@ To see if these versions work together, go into nixcrpkgs and run `./support/man
 * gcroots: /nix/store/gp1qfjy27day4yaxzij3qsgf1vx0522p-gcroots.txt
 * nixcrpkgs: f5bc2690909ece7d6b1d042818390465afc151c2
 * nixpkgs: 7d864c6bd63
-* nix: 2.1.3
+* nix: 2.2
