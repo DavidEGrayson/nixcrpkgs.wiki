@@ -41,3 +41,9 @@ To see if these versions work together, go into nixcrpkgs and run `./support/man
 * nixcrpkgs: 2ed952ce98d3ad1db95b6f97fac10df7a30cfc37
 * nixpkgs: 0fe6b1ccde4f80ff7a3c969dffb57a811932dc38
 * nix: 2.2
+
+**On 2022-09-10, @DavidEGrayson says:** I successfully built everything:
+* gcroots: dk7siy6rs8wzy41h549mkf9c6ac7fs5y-gcroots.txt.drv
+* nixcrpkgs: f6243251fa5887829e0e7f10ecb92d031f3b3226
+* nixpkgs: 67e45078141102f45eff1589a831aeaa3182b41e
+* nix: 2.11.0
