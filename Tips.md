@@ -3,7 +3,7 @@
 Add this near the top of a builder script:
 
 ```sh
-mkdir bin
+mkdir $out bin
 export PATH=$PWD/bin:$PATH
 cat > bin/pkg-config-cross <<EOF
 #!/usr/bin/env bash
