@@ -2,7 +2,7 @@
 
 Add this near the top of a builder script:
 
-```text
+```sh
 mkdir bin
 export PATH=$PWD/bin:$PATH
 cat > bin/pkg-config-cross <<EOF
