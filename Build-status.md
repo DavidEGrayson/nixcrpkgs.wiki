@@ -47,3 +47,9 @@ To see if these versions work together, go into nixcrpkgs and run `./support/man
 * nixcrpkgs: f6243251fa5887829e0e7f10ecb92d031f3b3226
 * nixpkgs: 67e45078141102f45eff1589a831aeaa3182b41e
 * nix: 2.11.0
+
+**On 2023-08-04, @DavidEGrayson says:** I successfully built everything:
+* gcroots: /nix/store/fy50mcg3kx88xcqh14sk9r9l29r3jf0c-gcroots.txt
+* nixcrpkgs: 05257e75b31709efa998b7f6f7fa3ccee221fe7a
+* nixpkgs: 67e45078141102f45eff1589a831aeaa3182b41e
+* nix: 2.11.0
