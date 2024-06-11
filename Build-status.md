@@ -54,7 +54,12 @@ To see if these versions work together, go into nixcrpkgs and run `./support/man
 * nixpkgs: 67e45078141102f45eff1589a831aeaa3182b41e
 * nix: 2.11.0
 
-**On 2023-08-05, @DavidEGrayson says:** I successfully build everything:
+**On 2023-08-05, @DavidEGrayson says:** I successfully built everything:
 * nixcrpkgs: b25e13daef5118a9939f2b1e1c0de0d4209effbd
 * nixpkgs: 9652a97d9738d3e65cf33c0bc24429e495a7868f (23.05)
+* nix: 2.11.0
+
+**On 2024-06-11, @DavidEGrayson wrote:** I successfully built everything:
+* nixcrpkgs: a32cbf3637151e2fc56ea8e52cf305bb958526a8
+* nixpkgs: 2387629af6e2e2691255bc6f506069d0453ab73d
 * nix: 2.11.0
